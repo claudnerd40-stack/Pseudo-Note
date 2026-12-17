@@ -1,5 +1,5 @@
 /* Pseudo Notes Pro — Service Worker (v16) */
-const C='pn-v17-20261217';
+const C='pn-v18-20261217';
 const SHELL=['./','index.html','manifest.webmanifest','icons/icon-192-v2.png','icons/icon-512-v2.png','icons/maskable-512-v2.png',
   'lib/telegram-web-app.js','lib/pdf.min.js','lib/pdf.worker.min.js','lib/jspdf.umd.min.js','lib/tesseract.min.js'];
 const HOSTS=new Set(['fonts.googleapis.com','fonts.gstatic.com','cdn.jsdelivr.net','tessdata.projectnaptha.com','cdnjs.cloudflare.com']);
