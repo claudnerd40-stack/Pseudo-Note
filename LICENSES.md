@@ -12,3 +12,6 @@
 - **ProNotes** (ItzNikk) — Apache License 2.0: فكرة القلم الشمعي.
 - **xnotes-android** (Shardul Vikram Singh) — MIT License: فكرة قلم النيون المتوهّج.
 - **Cahier** (Android Open Source Project) — Apache License 2.0: مرجع لتجربة الأقلام والواجهة.
+
+
+- Lucide icons (ISC License) — https://lucide.dev
